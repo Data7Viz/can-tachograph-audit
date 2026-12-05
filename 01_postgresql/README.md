@@ -74,6 +74,74 @@ awk '{
 ```
 </details>
 
+<details>
+<summary><b>Первый запрос к серверу базы данных</b></summary>
+
+- Создал новую таблицу старую удалил. 
+- Скаримил ИИ очищеную строку в формате csv 
+
+- **ИИ сгенерировал таблицу структуру**   
+
+```
+CREATE TABLE can_logs (
+    id BIGSERIAL PRIMARY KEY,
+    frame_timestamp DOUBLE PRECISION NOT NULL,
+    can_id VARCHAR(8) NOT NULL,
+    dlc SMALLINT NOT NULL,
+    payload BYTEA NOT NULL
+);
+
+```
+- **Изменил имена полей, столбцы будущей таблицы**
+
+```
+CREATE TABLE can_logs (
+    num_str BIGSERIAL PRIMARY KEY,
+    time DOUBLE PRECISION NOT NULL,
+    id VARCHAR(8) NOT NULL,
+    dlc SMALLINT NOT NULL,
+    data BYTEA NOT NULL
+);
+
+```
+- **Загрузил данные**
+
+```
+\copy can_logs (time, id, dlc, data) FROM 'clean_log.csv' WITH (FORMAT csv);
+
+```
+
+- **Первый запрос**
+
+```
+SELECT * FROM can_logs LIMIT 5;
+
+```
+
+- SELECT - аналог принта, FROM - цикл for, can_logs - имя структуры, LIMIT - интерации
+
+В реальной практике аналитика я думаю основа это запросы. Хотя с другой стороны берёшь данные с удалённого сервера загружаешь на сервер локал хост и крути их как хочешь. В этом случае делай что хочешь серевер если и положишь то на 127 адресе. 
+
+### Нужно практиковаться с запросами на сервер базы данных 
+
+</details> 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
