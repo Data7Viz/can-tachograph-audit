@@ -11,6 +11,7 @@
 
 <details>
 <summary><b>Создал базу данных + таблицу</b></summary>
+<img width="1792" height="1108" alt="Снимок экрана от 2026-12-05 13-12-55" src="https://github.com/user-attachments/assets/adf19626-e322-4bfd-9ba6-5575d22fc64a" />
 
 - **Создал базу данных** tachograph_audit (аналогия создания директории) 
 - **Перешёл в созданную базу** \c tachograph_audit (аналогия директорию)
