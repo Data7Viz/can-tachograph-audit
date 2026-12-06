@@ -1,4 +1,4 @@
-# can_tachograph_audit
+# can-tachograph-audit
 
 ## Цель проекта вкатиться в аналитику с нуля. 
 - **1** установка  на 127 адресе (local host) сервера баз данных PostgreSQL. 
