@@ -13,6 +13,7 @@
 
 <details>
 <summary><b>Смотреть карту сети</b></summary>
+<img width="1464" height="1116" alt="Снимок экрана от 2026-12-06 12-52-26" src="https://github.com/user-attachments/assets/0579987a-b282-4c00-a3cf-7b628bc0d64f" />
 
 </details>
 
