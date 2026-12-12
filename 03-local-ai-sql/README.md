@@ -14,5 +14,7 @@
 (cat schema.txt; echo "посчитай колличество сообщений от тахографа") | ollama run qwen2.5-coder:7b | sed '/```/d' | tee /dev/tty | startsql -d tachograph_audit
 
 ```
+<img width="1753" height="559" alt="Снимок экрана от 2026-12-12 16-39-19" src="https://github.com/user-attachments/assets/919bb603-503c-49d5-bd75-832d3f7fb0db" />
+
 
 - **Есть вариант API REST JSON** этот вариает по сложней есть возможность написать **Агента** 
