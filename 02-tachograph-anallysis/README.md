@@ -96,6 +96,7 @@ for i in {1..50}; do echo "=== Тест $i ==="; (cat schema.txt; echo "посч
 
 ## Анализ
 
+<img width="1614" height="242" alt="Снимок экрана от 2026-12-17 13-35-15" src="https://github.com/user-attachments/assets/b0153b30-d03d-4c63-931f-8a4999dbe9e4" />
 
 ```
 
@@ -110,6 +111,7 @@ CAN ID  PGN     Стандарт J1939  Что передаёт тахограф
 ```
 **Тахограф полностью инициализирован на шине и работает в штатном режиме** 
 
+<img width="1909" height="527" alt="Снимок экрана от 2026-12-17 13-57-51" src="https://github.com/user-attachments/assets/39321aa4-cde4-48b9-8493-b621f376eddc" />
 
 **Потери пакетов не зафиксировано, тайминг стабилен, узел исправен** 
 </details> 
